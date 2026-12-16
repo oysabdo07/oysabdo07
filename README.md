@@ -1,13 +1,13 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+oysabdo07+%E2%9C%A8;History+enjoyer+%F0%9F%93%9C;Anime+fan+%F0%9F%8E%8C;Linux+tinkerer+%F0%9F%90%A7;Always+learning+%E2%9A%94%EF%B8%8F)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+oysabdo07+%E2%9C%A8;History+enjoyer+%F0%9F%93%9C;Re%3AZero+fan+%F0%9F%92%99;Linux+tinkerer+%F0%9F%90%A7;Always+learning+%E2%9A%94%EF%B8%8F)](https://git.io/typing-svg)
 
 </div>
 
 ## 👋 About Me
 
 - 📜 **History lover** — I enjoy exploring the past, from ancient civilizations to modern turning points.
-- 🎌 **Anime fan** — stories, worlds, and characters that inspire me.
+- 🎌 **Anime fan** — huge **Re:Zero** fan, and I even run Re:Zero-themed setups on my machine.
 - 🐧 **Linux tinkerer** — daily driving **CachyOS**, customizing my setup and tools.
 - 💻 **Developer** — building with Python and C++.
 - 🌱 Always curious, always learning something new.
@@ -23,6 +23,16 @@
 [![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
 [![OpenCode](https://img.shields.io/badge/OpenCode-CLI-000000?style=for-the-badge&logo=terminal&logoColor=white)](https://opencode.ai)
+
+</div>
+
+## 💙 Favorite Anime
+
+<div align="center">
+
+[![Re:Zero](https://img.shields.io/badge/Favorite%20Anime-Re%3AZero-4B6CB7?style=for-the-badge&logo=stars&logoColor=white)](https://myanimelist.net/anime/31240/Re_Zero_kara_Hajimeru_Isekai_Seikatsu)
+
+*"I can return by death."*
 
 </div>
 
