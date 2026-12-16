@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/rem-subaru.svg" alt="Rem and Subaru from Re:Zero" width="100%" />
+  <img src="assets/rem-subaru.gif" alt="Rem and Subaru from Re:Zero" width="420" />
 </div>
 
 ## 👋 About Me
