@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070a1c"/>
+      <stop offset="0.6" stop-color="#14163a"/>
+      <stop offset="1" stop-color="#221a3d"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.42" cy="0.38" r="0.72">
+      <stop offset="0" stop-color="#ff8a6b"/>
+      <stop offset="0.45" stop-color="#f0453f"/>
+      <stop offset="1" stop-color="#a8122f"/>
+    </radialGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5a4d" stop-opacity="0.5"/>
+      <stop offset="0.7" stop-color="#ff3d4d" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ff3d4d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0c22"/>
+      <stop offset="1" stop-color="#05040c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1200" height="340" fill="url(#sky)"/>
+  <circle cx="600" cy="225" r="330" fill="url(#sunGlow)"/>
+
+  <!-- Stars -->
+  <g fill="#ffffff">
+    <circle cx="90" cy="60" r="2" opacity="0.8"/>
+    <circle cx="210" cy="40" r="1.6" opacity="0.6"/>
+    <circle cx="330" cy="80" r="1.8" opacity="0.7"/>
+    <circle cx="450" cy="35" r="1.5" opacity="0.6"/>
+    <circle cx="760" cy="50" r="1.8" opacity="0.7"/>
+    <circle cx="900" cy="90" r="1.6" opacity="0.6"/>
+    <circle cx="1050" cy="45" r="2" opacity="0.8"/>
+    <circle cx="1140" cy="120" r="1.6" opacity="0.6"/>
+    <circle cx="60" cy="150" r="1.5" opacity="0.5"/>
+    <circle cx="1180" cy="190" r="1.5" opacity="0.5"/>
+    <circle cx="520" cy="60" r="1.4" opacity="0.5"/>
+    <circle cx="1010" cy="150" r="1.4" opacity="0.5"/>
+  </g>
+
+  <!-- Red sun -->
+  <circle cx="600" cy="215" r="190" fill="url(#sun)"/>
+  <g fill="#0b0b22" opacity="0.26">
+    <rect x="410" y="245" width="380" height="9" rx="4.5"/>
+    <rect x="440" y="268" width="320" height="7" rx="3.5"/>
+    <rect x="395" y="292" width="410" height="11" rx="5.5"/>
+  </g>
+
+  <!-- Distant mountains -->
+  <path d="M-20 280 L130 190 L250 255 L380 175 L500 245 L620 185 L750 255 L880 190 L1010 250 L1120 200 L1220 270 L1220 360 L-20 360 Z" fill="#151433" opacity="0.9"/>
+
+  <!-- Torii gate -->
+  <g fill="#0b0a1c" transform="translate(955 150) scale(0.8)">
+    <path d="M0 0 Q60 18 120 0 L120 12 Q60 32 0 12 Z"/>
+    <rect x="16" y="26" width="88" height="12" rx="3"/>
+    <rect x="32" y="10" width="12" height="170"/>
+    <rect x="76" y="10" width="12" height="170"/>
+    <rect x="46" y="30" width="28" height="9"/>
+  </g>
+
+  <!-- Ground hill -->
+  <path d="M-20 305 Q300 245 600 285 Q900 325 1220 270 L1220 360 L-20 360 Z" fill="url(#hill)"/>
+
+  <!-- Chibi Rem (Re:Zero) -->
+  <g transform="translate(690 148) scale(0.44)">
+    <path d="M -66 88 C -78 34 -44 -14 0 -14 C 44 -14 78 34 66 88 C 72 130 66 168 52 190 C 46 160 48 126 42 104 L -42 104 C -48 130 -48 160 -56 192 C -72 166 -74 128 -66 88 Z" fill="#2f7fd0"/>
+    <rect x="-12" y="142" width="24" height="26" rx="8" fill="#f2c9b3"/>
+    <path d="M -34 162 C -54 172 -62 205 -64 250 L -74 350 L 74 350 L 64 250 C 62 205 54 172 34 162 Z" fill="#191a2e"/>
+    <path d="M -26 160 L 0 186 L -34 190 Z" fill="#f5f7ff"/>
+    <path d="M 26 160 L 0 186 L 34 190 Z" fill="#f5f7ff"/>
+    <path d="M -22 196 Q 0 188 22 196 L 36 350 L -36 350 Z" fill="#f5f7ff"/>
+    <ellipse cx="-48" cy="190" rx="22" ry="26" fill="#191a2e" transform="rotate(-14 -48 190)"/>
+    <ellipse cx="48" cy="190" rx="22" ry="26" fill="#191a2e" transform="rotate(14 48 190)"/>
+    <ellipse cx="-55" cy="211" rx="12" ry="7" fill="#f5f7ff" transform="rotate(-14 -55 211)"/>
+    <ellipse cx="55" cy="211" rx="12" ry="7" fill="#f5f7ff" transform="rotate(14 55 211)"/>
+    <circle cx="-59" cy="225" r="10" fill="#ffe3d0"/>
+    <circle cx="59" cy="225" r="10" fill="#ffe3d0"/>
+    <rect x="-12" y="188" width="24" height="10" rx="5" fill="#2f7fd0"/>
+    <ellipse cx="0" cy="96" rx="58" ry="56" fill="#ffe3d0"/>
+    <path d="M -64 92 C -70 36 -40 -12 0 -14 C 40 -12 70 36 64 92 C 62 104 60 112 56 118 C 54 92 48 70 38 58 C 22 76 0 84 -18 82 C -34 86 -50 96 -56 116 C -62 106 -64 100 -64 92 Z" fill="#5aa9ec"/>
+    <path d="M -60 70 C -52 40 -26 14 4 8 C -2 36 -10 66 -30 96 C -40 112 -46 122 -50 132 C -58 112 -62 92 -60 70 Z" fill="#4d9ee6"/>
+    <path d="M 58 78 C 68 104 68 140 56 174 C 52 144 52 118 48 96 Z" fill="#4d9ee6"/>
+    <path d="M -60 86 C -68 116 -66 150 -56 180 C -54 148 -52 122 -48 100 Z" fill="#4d9ee6"/>
+    <path d="M -30 32 C -10 18 14 16 32 24" stroke="#9ed4ff" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <ellipse cx="28" cy="102" rx="15" ry="18" fill="#ffffff"/>
+    <ellipse cx="29" cy="103" rx="11" ry="14" fill="#3f8fdc"/>
+    <ellipse cx="31" cy="106" rx="7" ry="9" fill="#1f5fa8"/>
+    <circle cx="25" cy="96" r="4.5" fill="#ffffff"/>
+    <circle cx="34" cy="110" r="2.2" fill="#ffffff" opacity="0.85"/>
+    <path d="M 12 90 Q 28 80 44 91" stroke="#203a63" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="44" cy="124" rx="8" ry="4.5" fill="#ff9fb0" opacity="0.65"/>
+    <ellipse cx="-32" cy="124" rx="8" ry="4.5" fill="#ff9fb0" opacity="0.65"/>
+    <path d="M -2 130 Q 5 139 12 130" stroke="#b05a63" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M -52 28 Q -40 2 -18 4 Q -6 -8 10 0 Q 28 -8 40 8 Q 58 10 58 34 Q 44 22 28 24 Q 14 14 0 22 Q -16 12 -30 24 Q -44 18 -52 28 Z" fill="#ffffff"/>
+    <path d="M -50 30 Q -38 18 -24 24 M -14 20 Q 0 14 14 22 M 28 26 Q 42 20 54 32" stroke="#cdd8ee" stroke-width="2" fill="none"/>
+    <circle cx="-44" cy="30" r="6" fill="#2f7fd0"/>
+    <circle cx="-44" cy="30" r="2.5" fill="#9ed4ff"/>
+  </g>
+
+  <!-- Chibi Subaru (Re:Zero) -->
+  <g transform="translate(818 152) scale(0.44)">
+    <!-- neck -->
+    <rect x="-12" y="142" width="24" height="26" rx="8" fill="#f2c9b3"/>
+    <!-- tracksuit body -->
+    <path d="M -34 160 C -56 172 -64 210 -66 258 L -74 350 L 74 350 L 66 258 C 64 210 56 172 34 160 Z" fill="#1c1e34"/>
+    <!-- orange inner shirt -->
+    <path d="M -15 162 L 0 190 L 15 162 L 11 230 L 0 215 L -11 230 Z" fill="#ff8a3d"/>
+    <!-- white jacket trim/stripes -->
+    <path d="M -26 158 L 0 184 L 26 158" stroke="#eef2ff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+    <path d="M -52 180 C -58 212 -61 252 -63 294" stroke="#eef2ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 52 180 C 58 212 61 252 63 294" stroke="#eef2ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 0 190 L 0 350" stroke="#34385c" stroke-width="3"/>
+    <!-- sleeves and hands -->
+    <ellipse cx="-48" cy="190" rx="22" ry="26" fill="#1c1e34" transform="rotate(-14 -48 190)"/>
+    <ellipse cx="48" cy="190" rx="22" ry="26" fill="#1c1e34" transform="rotate(14 48 190)"/>
+    <circle cx="-59" cy="225" r="10" fill="#ffe3d0"/>
+    <circle cx="59" cy="225" r="10" fill="#ffe3d0"/>
+    <!-- face -->
+    <ellipse cx="0" cy="96" rx="56" ry="55" fill="#ffe3d0"/>
+    <!-- spiky black hair back -->
+    <path d="M -58 88 C -74 58 -68 26 -48 10 L -56 -8 L -32 2 L -20 -18 L 0 0 L 18 -20 L 30 0 L 54 -10 L 46 12 C 68 28 74 62 58 90 C 62 120 58 148 50 168 L 42 118 L -42 118 L -52 170 C -62 148 -64 118 -58 88 Z" fill="#1d1f31"/>
+    <!-- spiky bangs -->
+    <path d="M -56 68 L -42 44 L -30 62 L -16 34 L 0 60 L 16 36 L 30 62 L 44 46 L 56 70 C 56 90 52 104 48 114 C 40 94 28 80 14 74 C 2 90 -18 94 -34 88 C -46 98 -52 114 -54 124 C -58 102 -58 84 -56 68 Z" fill="#262840"/>
+    <!-- hair highlight -->
+    <path d="M -22 26 L -8 16 M 10 18 L 24 26" stroke="#4a4f78" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- eyes -->
+    <ellipse cx="-20" cy="102" rx="12" ry="14" fill="#ffffff"/>
+    <ellipse cx="-20" cy="103" rx="9" ry="11" fill="#3b4666"/>
+    <ellipse cx="-20" cy="105" rx="5" ry="6" fill="#161a2c"/>
+    <circle cx="-24" cy="97" r="3.5" fill="#ffffff"/>
+    <ellipse cx="20" cy="102" rx="12" ry="14" fill="#ffffff"/>
+    <ellipse cx="20" cy="103" rx="9" ry="11" fill="#3b4666"/>
+    <ellipse cx="20" cy="105" rx="5" ry="6" fill="#161a2c"/>
+    <circle cx="16" cy="97" r="3.5" fill="#ffffff"/>
+    <path d="M -34 88 Q -20 80 -6 88" stroke="#12141f" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <path d="M 6 88 Q 20 80 34 88" stroke="#12141f" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <!-- blush and smirk -->
+    <ellipse cx="40" cy="122" rx="7" ry="4" fill="#ff9fb0" opacity="0.55"/>
+    <ellipse cx="-40" cy="122" rx="7" ry="4" fill="#ff9fb0" opacity="0.55"/>
+    <path d="M -8 132 Q 4 140 14 131" stroke="#a0525c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sakura petals -->
+  <g fill="#ff9bb5">
+    <path d="M210 140 q16 -18 30 -4 q-12 16 -30 4 z" opacity="0.85"/>
+    <path d="M960 80 q14 -16 28 -2 q-12 14 -28 2 z" opacity="0.8"/>
+    <path d="M340 220 q14 -16 28 -2 q-12 14 -28 2 z" opacity="0.75"/>
+    <path d="M560 130 q12 -14 24 -2 q-10 12 -24 2 z" opacity="0.7"/>
+    <path d="M1080 240 q14 -16 28 -2 q-12 14 -28 2 z" opacity="0.75"/>
+    <path d="M120 280 q14 -16 28 -2 q-12 14 -28 2 z" opacity="0.6"/>
+    <path d="M480 60 q12 -14 24 -2 q-10 12 -24 2 z" opacity="0.65"/>
+    <path d="M820 110 q12 -14 24 -2 q-10 12 -24 2 z" opacity="0.65"/>
+  </g>
+</svg>
