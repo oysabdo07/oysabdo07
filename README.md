@@ -4,10 +4,6 @@
 
 </div>
 
-<div align="center">
-  <img src="assets/rem-subaru.gif" alt="Rem and Subaru from Re:Zero" width="420" />
-</div>
-
 ## 👋 About Me
 
 - 📜 **History lover** — I enjoy exploring the past, from ancient civilizations to modern turning points.
