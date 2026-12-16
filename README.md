@@ -9,7 +9,7 @@
 - 📜 **History lover** — I enjoy exploring the past, from ancient civilizations to modern turning points.
 - 🎌 **Anime fan** — stories, worlds, and characters that inspire me.
 - 🐧 **Linux tinkerer** — daily driving **CachyOS**, customizing my setup and tools.
-- 💻 **Developer** — building with Python, C++, Rust, and Node.js.
+- 💻 **Developer** — building with Python and C++.
 - 🌱 Always curious, always learning something new.
 - 📫 How to reach me: open an issue or discussion on any of my repos.
 
@@ -21,8 +21,6 @@
 [![Fish](https://img.shields.io/badge/Fish-Shell-2D8CFF?style=for-the-badge&logo=gnubash&logoColor=white)](https://fishshell.com)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org)
-[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://rust-lang.org)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
 [![OpenCode](https://img.shields.io/badge/OpenCode-CLI-000000?style=for-the-badge&logo=terminal&logoColor=white)](https://opencode.ai)
 
